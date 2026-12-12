@@ -4,7 +4,8 @@
 
 ## Features
 
-- **Dashboard Analytics**: Real-time KPIs (Total Projects, Active Projects, Completed Projects, Total Target, Total Achievement, Overall Completion %), Project Progress Comparison bar chart, Environmental Category Distribution donut chart, and Recently Updated Projects table.
+- **Dashboard Analytics**: Real-time KPIs (Total Projects, Active Projects, Overall Progress), Target vs. Achievement bar chart, Environmental Project Categories donut chart, Monthly Growth Trend line chart, and Recent Project Activity table.
+- **Progress History & Time-Series Logs**: Track periodic project updates in Supabase (`progress_logs`), visualize month-by-month growth on the Dashboard and per-project progress vs. target on Project Details, and allow Admins to log or delete progress entries with automatic project sync.
 - **Project Management**: Full CRUD for environmental projects across 5 categories (`Tree Plantation`, `Waste Management`, `Water Conservation`, `Renewable Energy`, `Biodiversity`), with search and category/status filtering.
 - **Dynamic Business Logic**:
   - Progress is dynamically computed as `(achieved / target) * 100`.
@@ -22,7 +23,8 @@
 VanaTrack/
 ├── supabase/
 │   ├── schema.sql          # Tables, triggers, and RLS policies
-│   └── seed.sql            # Optional sample environmental projects
+│   ├── seed.sql            # Optional sample environmental projects
+│   └── progress_logs.sql   # Progress history table, RLS, and sample monthly logs
 ├── src/
 │   ├── components/
 │   │   ├── Auth/           # ProtectedRoute (auth + admin guard)
@@ -53,7 +55,8 @@ npm install
 1. Create a new project at [supabase.com](https://supabase.com).
 2. Open **SQL Editor** in your Supabase dashboard and run the contents of `supabase/schema.sql`.
 3. *(Optional)* Run `supabase/seed.sql` in the SQL Editor to populate sample environmental projects.
-4. Copy `.env.example` to `.env` and fill in your project credentials (from **Project Settings → API**):
+4. *(Optional)* Run `supabase/progress_logs.sql` in the SQL Editor to enable progress history tracking and populate sample monthly logs.
+5. Copy `.env.example` to `.env.local` and fill in your project credentials (from **Project Settings → API**):
 
 ```env
 VITE_SUPABASE_URL=https://your-project-id.supabase.co
