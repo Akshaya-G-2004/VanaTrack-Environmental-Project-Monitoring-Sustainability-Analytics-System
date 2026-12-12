@@ -67,7 +67,7 @@ VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
 
 ### 3. Create Test Accounts & Assign Admin Role
 
-No credentials are hardcoded in the frontend. Create test accounts in Supabase **Authentication → Users** (or via `/login`), then assign roles in `public.profiles`.
+ Create test accounts in Supabase **Authentication → Users** (or via `/login`), then assign roles in `public.profiles`.
 
 For the **Admin test account** (`admin@vanatrack.com`), run in the Supabase **SQL Editor** to ensure the profile exists with the `admin` role:
 
