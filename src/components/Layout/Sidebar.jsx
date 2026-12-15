@@ -41,7 +41,6 @@ export default function Sidebar({ isOpen, onClose }) {
             </div>
             <div>
               <span className="text-base font-bold tracking-tight text-[#202B25]">VanaTrack</span>
-              <p className="text-[11px] font-medium text-[#78847D]">Environmental SaaS</p>
             </div>
           </div>
           <button

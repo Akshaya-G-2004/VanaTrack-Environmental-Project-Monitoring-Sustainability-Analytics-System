@@ -6,12 +6,12 @@ export default function Topbar({ title, subtitle, onMenuClick }) {
   const { user, isAdmin, role } = useAuth();
 
   return (
-    <header className="sticky top-0 z-20 flex h-16 items-center justify-between border-b border-[#E2E8E4] bg-white/95 px-4 shadow-sm backdrop-blur sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-20 flex h-16 items-center justify-between border-b border-[#CFE3D6] bg-[#E8F3ED]/95 px-4 shadow-sm backdrop-blur sm:px-6 lg:px-8">
       <div className="flex items-center gap-3">
         <button
           type="button"
           onClick={onMenuClick}
-          className="rounded-lg p-2 text-[#78847D] hover:bg-[#F7F9F7] hover:text-[#202B25] lg:hidden"
+          className="rounded-lg p-2 text-[#124D36] hover:bg-[#D5EBDD] lg:hidden"
           aria-label="Open navigation menu"
         >
           <Menu className="h-5 w-5" />
@@ -25,7 +25,7 @@ export default function Topbar({ title, subtitle, onMenuClick }) {
       </div>
 
       <div className="flex items-center gap-3">
-        <div className="hidden items-center gap-2 rounded-full border border-[#E2E8E4] bg-[#F7F9F7] px-3 py-1.5 sm:inline-flex">
+        <div className="hidden items-center gap-2 rounded-full border border-[#CFE3D6] bg-white/90 px-3 py-1.5 sm:inline-flex">
           <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#E8F3ED] text-[#18794E]">
             {isAdmin ? <ShieldCheck className="h-3.5 w-3.5" /> : <User className="h-3.5 w-3.5" />}
           </span>
