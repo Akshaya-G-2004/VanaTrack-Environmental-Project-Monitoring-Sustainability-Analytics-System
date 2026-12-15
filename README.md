@@ -67,7 +67,7 @@ VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
 
 ### 3. Create Test Accounts & Assign Admin Role
 
-No credentials are hardcoded in the frontend. Create test accounts in Supabase **Authentication → Users** (or via `/login`), then assign roles in `public.profiles`.
+ Create test accounts in Supabase **Authentication → Users** (or via `/login`), then assign roles in `public.profiles`.
 
 For the **Admin test account** (`admin@vanatrack.com`), run in the Supabase **SQL Editor** to ensure the profile exists with the `admin` role:
 
@@ -104,3 +104,10 @@ npm run build
 3. Set Framework Preset to **Vite**, Build Command to `npm run build`, and Output Directory to `dist`.
 4. Add the environment variables `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in Vercel **Project Settings → Environment Variables**.
 5. Deploy! `vercel.json` is already configured for React Router SPA rewrites and security headers.
+
+
+
+## Future Enhancements
+
+- **AI Sustainability Assistant (Chatbot)**: An in-app chatbot powered by an LLM (e.g., Gemini API) connected to Supabase so users can ask natural-language questions like *"Which projects are behind schedule?"*, *"How many trees were planted in Bengaluru?"*, or *"Summarize our progress this quarter."*
+- **Photo & Document Attachments**: Store field verification photos and compliance documents per project for every update in progress
